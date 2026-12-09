@@ -1,0 +1,86 @@
+{
+  "validation_selected_approach": "logistic_history",
+  "preferred_errors": [
+    {
+      "engine_id": 18,
+      "rul": 28,
+      "probability": 0.00849886823382912,
+      "prediction": 0,
+      "truth": 1
+    },
+    {
+      "engine_id": 37,
+      "rul": 21,
+      "probability": 0.09064163867450176,
+      "prediction": 0,
+      "truth": 1
+    },
+    {
+      "engine_id": 40,
+      "rul": 28,
+      "probability": 0.4249136092450542,
+      "prediction": 0,
+      "truth": 1
+    },
+    {
+      "engine_id": 41,
+      "rul": 18,
+      "probability": 0.18637446370292263,
+      "prediction": 0,
+      "truth": 1
+    },
+    {
+      "engine_id": 52,
+      "rul": 29,
+      "probability": 0.1717207721458804,
+      "prediction": 0,
+      "truth": 1
+    },
+    {
+      "engine_id": 53,
+      "rul": 26,
+      "probability": 0.18503570881828374,
+      "prediction": 0,
+      "truth": 1
+    },
+    {
+      "engine_id": 64,
+      "rul": 28,
+      "probability": 0.3245842705880559,
+      "prediction": 0,
+      "truth": 1
+    },
+    {
+      "engine_id": 77,
+      "rul": 34,
+      "probability": 0.5758666344046984,
+      "prediction": 1,
+      "truth": 0
+    },
+    {
+      "engine_id": 91,
+      "rul": 38,
+      "probability": 0.5533627206770183,
+      "prediction": 1,
+      "truth": 0
+    }
+  ],
+  "n_preferred_errors": 9,
+  "preferred_errors_at_rul_20_to_40_inclusive": 8,
+  "test_disagreement_engine_ids": [
+    40,
+    52,
+    61,
+    77,
+    90
+  ],
+  "always_negative_reference": {
+    "n": 100,
+    "tn": 75,
+    "fn": 25,
+    "tp": 0,
+    "fp": 0,
+    "recall": 0,
+    "f1": 0
+  }
+}

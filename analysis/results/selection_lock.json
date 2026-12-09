@@ -1,0 +1,87 @@
+{
+  "selected_by": "Highest arithmetic mean of 5 per-fold F1 scores, fixed probability cutoff >= 0.5. Ties keep first candidate/approach in script order.",
+  "preferred_approach": "logistic_history",
+  "window": 10,
+  "positive_if_rul_le": 30,
+  "threshold": 0.5,
+  "seed": 6630,
+  "train_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+  "train_rows": 20631,
+  "eligible_train_rows": 19731,
+  "train_positives": 3100,
+  "selected": {
+    "logistic_current": {
+      "approach": "logistic_current",
+      "parameter": "C",
+      "value": 0.1,
+      "mean_precision": 0.8817439744902691,
+      "mean_recall": 0.8412903225806453,
+      "mean_f1": 0.8605134515867627,
+      "mean_false_positive_rate": 0.021225313434311655,
+      "mean_balanced_accuracy": 0.9100325045731668,
+      "mean_accuracy": 0.9571738216011045,
+      "fold_f1_sample_sd": 0.019108693945220617,
+      "pooled_oof_f1": 0.8605840620359677
+    },
+    "logistic_history": {
+      "approach": "logistic_history",
+      "parameter": "C",
+      "value": 0.1,
+      "mean_precision": 0.8945908853179976,
+      "mean_recall": 0.867741935483871,
+      "mean_f1": 0.8805944566101708,
+      "mean_false_positive_rate": 0.019180846698289178,
+      "mean_balanced_accuracy": 0.9242805443927911,
+      "mean_accuracy": 0.9630520955714281,
+      "fold_f1_sample_sd": 0.02052772237528983,
+      "pooled_oof_f1": 0.8806678670813554
+    },
+    "forest_current": {
+      "approach": "forest_current",
+      "parameter": "min_samples_leaf",
+      "value": 2,
+      "mean_precision": 0.887667429311254,
+      "mean_recall": 0.8441935483870967,
+      "mean_f1": 0.8645734796071365,
+      "mean_false_positive_rate": 0.02014446665683131,
+      "mean_balanced_accuracy": 0.9120245408651326,
+      "mean_accuracy": 0.9585402449353616,
+      "fold_f1_sample_sd": 0.021338362797780393,
+      "pooled_oof_f1": 0.8648380700594844
+    },
+    "forest_history": {
+      "approach": "forest_history",
+      "parameter": "min_samples_leaf",
+      "value": 5,
+      "mean_precision": 0.9037775220941666,
+      "mean_recall": 0.8419354838709676,
+      "mean_f1": 0.8702902463403654,
+      "mean_false_positive_rate": 0.017199121553538692,
+      "mean_balanced_accuracy": 0.9123681811587145,
+      "mean_accuracy": 0.9606689333293807,
+      "fold_f1_sample_sd": 0.023292783561867803,
+      "pooled_oof_f1": 0.8705803869246164
+    }
+  },
+  "candidate_grid": {
+    "logistic": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "forest": [
+      2,
+      5,
+      10
+    ]
+  },
+  "source_script_sha256": "a5153feb87739d44927ba29fce6acefc3b705d469af902a7f2c04e35df26a9f1",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.4",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  }
+}

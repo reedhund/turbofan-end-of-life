@@ -1,0 +1,17 @@
+approach,rul_band,n_engines,n_incorrect,n_fp,n_fn,fp_engine_ids,fn_engine_ids
+logistic_current,0-20,16,1,0,1,,41
+logistic_current,21-30,9,6,0,6,,18 37 52 53 61 64
+logistic_current,31-40,3,1,1,0,91,
+logistic_current,41+,72,0,0,0,,
+logistic_history,0-20,16,1,0,1,,41
+logistic_history,21-30,9,6,0,6,,18 37 40 52 53 64
+logistic_history,31-40,3,2,2,0,77 91,
+logistic_history,41+,72,0,0,0,,
+forest_current,0-20,16,1,0,1,,41
+forest_current,21-30,9,6,0,6,,18 37 53 61 64 90
+forest_current,31-40,3,1,1,0,91,
+forest_current,41+,72,0,0,0,,
+forest_history,0-20,16,1,0,1,,41
+forest_history,21-30,9,6,0,6,,18 37 40 53 61 64
+forest_history,31-40,3,1,1,0,91,
+forest_history,41+,72,0,0,0,,
